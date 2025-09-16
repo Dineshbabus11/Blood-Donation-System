@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+*{
+    font-family: "Outfit", sans-serif;
+}
+body{
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+
+body ul{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    list-style-type:none;
+}
+
+body ul li{
+    cursor: pointer;
+}
+
+body ul li:hover{
+    color: rgb(103, 93, 93);
+}
+
+#content{
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#content form{
+    display: flex;
+    flex-direction: column;
+}
+
+#content input,#content select{
+    margin-bottom: 20px;
+    height: 30px;
+    width: 600px;
+}
